@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗓️ Smart Schedule
+#  Smart Schedule
 
 ### AI-powered course scheduling for the KSU Software Engineering Department
 
@@ -27,10 +27,10 @@ Every semester, building the department's course schedule means juggling student
 
 ```mermaid
 flowchart LR
-    ST[🎓 Students] -->|Elective preferences · feedback| SC
-    SC[🧩 Scheduling Committee] -->|AI-generated draft| TLC[📚 Teaching Load Committee]
+    ST[ Students] -->|Elective preferences · feedback| SC
+    SC[Scheduling Committee] -->|AI-generated draft| TLC[ Teaching Load Committee]
     TLC -->|Load review · edits · approval| SC
-    R[🗂️ Registrar] -->|Irregular student requests| SC
+    R[ Registrar] -->|Irregular student requests| SC
     SC -->|Final schedule| ST
 ```
 
@@ -43,13 +43,13 @@ flowchart LR
 
 ## Highlights
 
-- 🤖 **AI schedule generation** with the OpenAI API (`gpt-4o-mini`), guided by department rules and committee input
-- 👥 **Real-time collaboration** on schedules using Yjs over WebSockets
-- 🔐 **Role-based access** with JWT authentication and bcrypt-hashed passwords
-- 🕓 **Version history** — every edit is tracked with a "last edited" record
-- 🔔 **Notifications** for each role, plus email via EmailJS
-- 📊 **Dashboards** with Chart.js
-- 🐳 **Dockerized** development environment
+-  **AI schedule generation** with the OpenAI API (`gpt-4o-mini`), guided by department rules and committee input
+-  **Real-time collaboration** on schedules using Yjs over WebSockets
+-  **Role-based access** with JWT authentication and bcrypt-hashed passwords
+-  **Version history** — every edit is tracked with a "last edited" record
+-  **Notifications** for each role, plus email via EmailJS
+-  **Dashboards** with Chart.js
+-  **Dockerized** development environment
 
 ## Architecture
 
@@ -85,7 +85,7 @@ OPENAI_API_KEY=your_openai_key
 DATABASE_URL=your_postgres_connection_string
 ```
 
-> 🔒 Never commit `.env` files or API keys — committed OpenAI keys are disabled automatically.
+> Never commit `.env` files or API keys — committed OpenAI keys are disabled automatically.
 
 ### 2. Run with Docker
 
